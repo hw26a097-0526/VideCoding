@@ -1,0 +1,8 @@
+{
+  "name": "SkillUp Quest",
+  "description": "AIが動的に知の試練を生成する、学びとスキル成長をテーマにしたすごろく型ボードゲーム。IT・ファイナンス・サイエンス・ビジネスの4大スキルを磨き、最高ランクの「グランドマスター」を目指そう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
